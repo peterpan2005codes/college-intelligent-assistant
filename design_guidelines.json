@@ -1,0 +1,141 @@
+{
+    "project_name": "TNPSC & Tamil Nadu University Government Notice Assistant",
+    "archetype": "THE PERFORMANCE PRO & SWISS FUTURISTIC CIVIC INTELLIGENCE",
+    "theme_strategy": {
+        "default_mode": "dark",
+        "toggle_supported": true,
+        "description": "A high-trust, production-grade civic intelligence hub combining Tamil Nadu government institutional authority with a futuristic command-center aesthetic. Uses deep slate/obsidian foundations, neon status micro-beams, glassmorphism, and precise data density."
+    },
+    "typography": {
+        "font_family_imports": [
+            "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&family=Cinzel:wght@600;700;900&display=swap"
+        ],
+        "headings": {
+            "font_family": "'Plus Jakarta Sans', sans-serif",
+            "weights": "font-bold (700) or font-extrabold (800)",
+            "letter_spacing": "tracking-tight",
+            "h1": "text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-none",
+            "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+            "h3": "text-xl sm:text-2xl font-semibold tracking-tight",
+            "h4": "text-lg sm:text-xl font-medium"
+        },
+        "brand_header_accent": {
+            "font_family": "'Cinzel', serif",
+            "usage": "Used strictly for Tamil Nadu Emblem / Government Seal branding, official header emblems, and official decree watermarks."
+        },
+        "body": {
+            "font_family": "'Plus Jakarta Sans', sans-serif",
+            "weights": "font-normal (400) or font-medium (500)",
+            "size": "text-sm sm:text-base leading-relaxed"
+        },
+        "mono_data": {
+            "font_family": "'JetBrains Mono', monospace",
+            "usage": "Fetch timestamps, status codes, notice IDs, RAG context vectors, scrapers log tables, payload JSONs."
+        }
+    },
+    "color_palette": {
+        "dark_mode": {
+            "background": "#090d16",
+            "surface_card": "#111827",
+            "surface_card_elevated": "#1f293d",
+            "surface_glass": "rgba(17, 24, 39, 0.75)",
+            "border": "rgba(255, 255, 255, 0.12)",
+            "border_glow": "rgba(59, 130, 246, 0.3)",
+            "foreground": "#f8fafc",
+            "foreground_muted": "#94a3b8",
+            "primary": "#3b82f6",
+            "primary_glow": "#60a5fa",
+            "accent_tn_gold": "#f59e0b",
+            "accent_emerald_active": "#10b981",
+            "accent_rose_alert": "#f43f5e",
+            "accent_cyan_ai": "#06b6d4"
+        },
+        "light_mode": {
+            "background": "#f8fafc",
+            "surface_card": "#ffffff",
+            "surface_card_elevated": "#f1f5f9",
+            "surface_glass": "rgba(255, 255, 255, 0.85)",
+            "border": "#e2e8f0",
+            "border_glow": "rgba(37, 99, 235, 0.2)",
+            "foreground": "#0f172a",
+            "foreground_muted": "#64748b",
+            "primary": "#1d4ed8",
+            "primary_glow": "#3b82f6",
+            "accent_tn_gold": "#d97706",
+            "accent_emerald_active": "#059669",
+            "accent_rose_alert": "#e11d48",
+            "accent_cyan_ai": "#0891b2"
+        }
+    },
+    "layout_and_bento": {
+        "dashboard_grid_mode": "MODE B - High Density Grid with Data Correlation",
+        "desktop_columns": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+        "widget_ratios": {
+            "summary_stats": "col-span-1 row-span-1",
+            "main_notice_feed": "col-span-1 md:col-span-2 lg:col-span-3 row-span-2",
+            "source_status_sidebar": "col-span-1 row-span-2",
+            "fetch_logs_table": "col-span-full"
+        },
+        "spacing_philosophy": "Generous Spacing (p-6 to p-8 internal padding for card containers to prevent border collisions)."
+    },
+    "surface_tactics": {
+        "glassmorphism": "backdrop-blur-xl bg-slate-900/80 border border-white/10 shadow-2xl",
+        "tracing_beam": "Card borders with active status exhibit subtle blue/emerald linear ambient glows on hover",
+        "grid_borders": "1px subtle division lines with zero jagged edges, clean align-items: stretch"
+    },
+    "key_components_to_improve": [
+        {
+            "component": "Header / Navbar",
+            "requirements": "Sticky glassmorphism header (z-50) with TN Seal Branding, Live Scraper Pulse indicator ('ONLINE' with pulsing dot), Mode Toggle, Manual 'Fetch Now' trigger button, and clear Navigation Tabs (All Notices, TNPSC, Universities, Saved, Logs, Sources)."
+        },
+        {
+            "component": "Dashboard Key Metrics",
+            "requirements": "4 high-density metric widgets with trend sparklines/badges: Total Scraped Notices, Active Sources (e.g. TNPSC, Anna Univ), Saved Notices, and Last Scraping Run."
+        },
+        {
+            "component": "Notice Feed & Search/Filter Controls",
+            "requirements": "Search bar with real-time text query + Category Badges (Exams, Results, Recruitment, Admissions, Circulars) + Source Select + State Filter (All, Unread, Saved, Archived). Notice Cards feature urgency level, release date, verified badge, and instant action buttons (Mark Read, Save/Bookmark, Archive, View Original PDF/Link, Ask AI)."
+        },
+        {
+            "component": "AI RAG Chat Assistant (Floating & Embedded)",
+            "requirements": "Futuristic cyan-glowing assistant drawer/modal with prompt recommendations ('Summarize TNPSC Group 4 notice', 'Show Anna University reval dates'), citation references with clickable notice chips, and streaming message UI."
+        },
+        {
+            "component": "Source Management Panel",
+            "requirements": "Grid/Table of scrapers (TNPSC portal, Anna Univ COE, Madras Univ, etc.) showing URL, status (Active/Syncing/Failed), scraper rate, SSL verification, toggle switch, and 'Add New Source' dialog."
+        },
+        {
+            "component": "Fetch History / Scraper Logs Table",
+            "requirements": "Data table with JetBrains Mono log records: Timestamp, Source Name, HTTP Status (200 OK / 404 / Timeout), Notices Found, Notices Ingested, Error logs collapsible accordion."
+        }
+    ],
+    "image_urls": [
+        {
+            "category": "hero_tn_emblem_backdrop",
+            "url": "https://images.unsplash.com/photo-1544588440-fc7551331160?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHx0YW1pbCUyMG5hZHUlMjBnb3Zlcm5tZW50JTIwYXJjaGl0ZWN0dXJlJTIwbW9udW1lbnQlMjBtYXB8ZW58MHx8fHwxNzkyMzAxODk3fDA&ixlib=rb-4.1.0&q=85",
+            "usage": "Background visual subtle blur overlay for TN emblem / header splash."
+        },
+        {
+            "category": "anna_university_architecture",
+            "url": "https://images.unsplash.com/photo-1642516861335-97971622499e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHw0fHx0YW1pbCUyMG5hZHUlMjBnb3Zlcm5tZW50JTIwYXJjaGl0ZWN0dXJlJTIwbW9udW1lbnQlMjBtYXB8ZW58MHx8fHwxNzkyMzAxODk3fDA&ixlib=rb-4.1.0&q=85",
+            "usage": "University source banner preview image."
+        },
+        {
+            "category": "heritage_fort_source",
+            "url": "https://images.pexels.com/photos/17663171/pexels-photo-17663171.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+            "usage": "Tamil Nadu heritage architecture background element."
+        }
+    ],
+    "accessibility_and_testing": {
+        "data_testid_policy": "MANDATORY: Every interactive element, filter chip, search box, action button, status pill, log row, and tab MUST have clear data-testid in kebab-case format (e.g. data-testid='notice-search-input', data-testid='fetch-now-button', data-testid='notice-card-save-1').",
+        "apca_contrast": "Text readability contrast >= 4.5:1 for normal text, explicit text color on hover state."
+    },
+    "instructions_to_main_agent": [
+        "1. Inject Google Fonts (@import line inside index.css) for Plus Jakarta Sans, JetBrains Mono, and Cinzel.",
+        "2. Ensure header uses glassmorphism and z-50 with TN Seal / Civic emblem styling.",
+        "3. Implement smooth theme toggle (dark mode default, light mode toggleable) with tailwind dark classes.",
+        "4. Add Sonner toast notifications when manual fetch completes or when saved/archived status changes.",
+        "5. Use Lucide icons (or Phosphor icons) for clear visual affordances on all notice states.",
+        "6. Build the AI Assistant with RAG context highlights so clicking 'Ask AI about this notice' populates the chat drawer with notice ID & context."
+    ]
+}

@@ -1,0 +1,12 @@
+# secrets / local configuration
+.env
+**/.env
+!.env.example
+# generated dependencies and build output
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+frontend/dist/
+.DS_Store

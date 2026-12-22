@@ -1,0 +1,8 @@
+crons:
+  - name: notice-fetch
+    description: "Scrapes all active verified government/university sources for new notices every 30 minutes"
+    cron: "*/30 * * * *"
+    endpoint: "{{BASE_URL}}/api/cron/fetch"
+    method: POST
+    # Cron endpoints must ack 2xx immediately; enqueue/background the actual work.
+    enabled: true
